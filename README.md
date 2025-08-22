@@ -1,4 +1,4 @@
-This is an entrance exam project for applying to the ML Engineer Intern position at Viettel Cyber Security. I also got this position!
+Just my little project when my friend told me about the CEH exam, and I decided to finetune Llamma 3.2 as chatbot to serve the purpose.
 
 
 
